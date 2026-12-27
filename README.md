@@ -4,6 +4,9 @@ Two repairs can pass the same tests even when one undoes an earlier fix. This pa
 
 **Ainiyaer Xilali and Yutian Chen** | Fudan University | Version 1.0.0
 
+**Cite this version**  
+Ainiyaer Xilali and Yutian Chen (2026). *Replication package for When a repair benchmark undoes an earlier fix* (v1.0.0). Zenodo. [10.5281/zenodo.25675651](https://doi.org/10.5281/zenodo.25675651)
+
 ## Quick start
 
 Run the following commands in a fresh copy on Linux with Python 3.10 or later. The first command checks the files and reproduces the report. The second requires Matplotlib. We tested with Python 3.10.12 and Matplotlib 3.5.1.
