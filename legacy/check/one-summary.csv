@@ -1,0 +1,11 @@
+task,repo,method,F,K,samebase,samecount,revert,forward
+beeware__briefcase-2401,beeware/briefcase,merge_commit,1,5,1,1,0,1
+conan-io__conan-18327,conan-io/conan,head_commit,0,42,1,1,1,0
+ds4sd__docling-824,DS4SD/docling,merge_commit,0,1,1,1,0,1
+duo-labs__py_webauthn-241,duo-labs/py_webauthn,head_commit,0,8,1,1,1,0
+openai__openai-agents-python-1782,openai/openai-agents-python,merge_commit,1,2,1,1,0,1
+python-wheel-build__fromager-653,python-wheel-build/fromager,head_commit,7,49,1,1,1,0
+sympy__sympy-27512,sympy/sympy,head_commit,2,14,1,1,1,0
+sympy__sympy-27685,sympy/sympy,head_commit,0,63,1,1,1,0
+sympy__sympy-28137,sympy/sympy,head_commit,0,100,1,1,1,0
+tobymao__sqlglot-5189,tobymao/sqlglot,merge_commit,2,18,1,1,0,1

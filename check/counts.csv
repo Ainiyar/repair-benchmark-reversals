@@ -1,0 +1,5 @@
+task,attempts,unique,affected,unchanged
+pyomo__pyomo-2849,4,2,1,0
+stac-utils__pystac-208,4,4,1,0
+openmdao__openmdao-2718,4,4,0,4
+jlowin__fastmcp-284,4,4,5,0

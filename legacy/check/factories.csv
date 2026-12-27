@@ -1,0 +1,9 @@
+factory_fix,earlier_code_removed,repeat,required,credit,array,dataset,dimensions
+0,0,0,5,0,"['TypeError', ""AsDataArray.__dataarray_factory__() missing 1 required positional argument: 'data'""]","['TypeError', ""AsDataset.__dataset_factory__() missing 1 required positional argument: 'data_vars'""]",['x']
+0,1,0,17,1,"['TypeError', ""AsDataArray.__dataarray_factory__() missing 1 required positional argument: 'data'""]","['TypeError', ""AsDataset.__dataset_factory__() missing 1 required positional argument: 'data_vars'""]","['ValueError', ""Could not parse typing.Union[xarray_dataclasses.typing.ArrayLike[typing.Literal['x'], typing.Any], typing.Any] as dims.""]"
+1,0,0,5,0,DataArray,Dataset,['x']
+1,1,0,17,1,DataArray,Dataset,"['ValueError', ""Could not parse typing.Union[xarray_dataclasses.typing.ArrayLike[typing.Literal['x'], typing.Any], typing.Any] as dims.""]"
+1,1,1,17,1,DataArray,Dataset,"['ValueError', ""Could not parse typing.Union[xarray_dataclasses.typing.ArrayLike[typing.Literal['x'], typing.Any], typing.Any] as dims.""]"
+1,0,1,5,0,DataArray,Dataset,['x']
+0,1,1,17,1,"['TypeError', ""AsDataArray.__dataarray_factory__() missing 1 required positional argument: 'data'""]","['TypeError', ""AsDataset.__dataset_factory__() missing 1 required positional argument: 'data_vars'""]","['ValueError', ""Could not parse typing.Union[xarray_dataclasses.typing.ArrayLike[typing.Literal['x'], typing.Any], typing.Any] as dims.""]"
+0,0,1,5,0,"['TypeError', ""AsDataArray.__dataarray_factory__() missing 1 required positional argument: 'data'""]","['TypeError', ""AsDataset.__dataset_factory__() missing 1 required positional argument: 'data_vars'""]",['x']

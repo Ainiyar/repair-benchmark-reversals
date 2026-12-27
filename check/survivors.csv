@@ -1,0 +1,14 @@
+task,partner,language,identical,branch,paired,other_present,local
+clap-rs__clap-5961,clap-rs__clap-5959,rust,1,1,1,1,0
+focus-shift__jollyday-745,focus-shift__jollyday-743,java,1,1,1,1,0
+goblint__cil-139,goblint__cil-135,ocaml,1,1,1,1,0
+graph-gophers__graphql-go-356,graph-gophers__graphql-go-364,go,1,1,0,0,1
+helm__helm-7640,helm__helm-7040,go,1,0,1,1,0
+kinto__kinto-http.py-138,kinto__kinto-http.py-137,python,1,1,0,1,1
+openmdao__openmdao-3190,openmdao__openmdao-3191,python,1,1,1,1,1
+platers__obsidian-linter-613,platers__obsidian-linter-612,ts,1,1,0,0,0
+pyomo__pyomo-2849,pyomo__pyomo-2848,python,1,1,1,1,1
+python-babel__babel-338,python-babel__babel-340,python,1,0,0,1,1
+rust-lang__cargo-14579,rust-lang__cargo-14587,rust,1,1,1,1,0
+stac-utils__pystac-208,stac-utils__pystac-207,python,1,1,0,1,1
+zh-lx__pinyin-pro-279,zh-lx__pinyin-pro-276,ts,1,1,0,0,1

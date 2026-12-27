@@ -1,0 +1,16 @@
+version,screen,pairs,repos,known,targets,covered
+board,bothpaths,138,47,2,2,1
+board,reuse,31,13,1,1,1
+board,prod_inverse,2,1,2,2,1
+board,test_inverse,2,1,2,2,1
+board,both,2,1,2,2,1
+update,bothpaths,16682,1572,6,6,6
+update,reuse,2777,547,2,2,2
+update,prod_inverse,19,16,6,6,6
+update,test_inverse,8,8,6,6,6
+update,both,8,8,6,6,6
+v2,bothpaths,47973,2073,121,106,63
+v2,reuse,20583,1663,69,65,42
+v2,prod_inverse,190,105,121,106,63
+v2,test_inverse,182,100,121,106,63
+v2,both,155,86,121,106,63

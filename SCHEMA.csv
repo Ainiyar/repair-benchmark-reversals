@@ -1,0 +1,64 @@
+path,records,fields
+affected-names.csv,74,task | name | role | status_both
+check/agent-runs.csv,200,task | program | policy | rep | F | Fp | K | Kp | reward | seconds | explicit | prior | scope
+check/audit.csv,1000,task | repo | lang | url | rank | eligible | random300 | prob1000 | case | pr_files | anchors | prod | test | outside_p | outside_t | base
+check/catalog.csv,6,task | table | base_commit | patch | test_patch | install_config | FAIL_TO_PASS | PASS_TO_PASS | problem_statement | cmd
+check/class.csv,17,task | base_match | count_ok | merged | case
+check/counts.csv,4,task | attempts | unique | affected | unchanged
+check/evidence.csv,90,task | role | path | head_match | merge_match | state | base | head | merge
+check/partition.csv,106,task | repo | strict | partners | anchor | signed | covered | pr_shared | unwitnessed | retained | pr_paths | ids | omitted | off | inv | extras | source_count
+check/patch-groups.csv,16,task | trace | within_task_group
+check/paths-check.csv,396,task | file | represented | ids | signed | overlap | test | ordinal | before_url | after_url
+check/paths.csv,396,task | file | represented | ids | signed | overlap | test
+check/projections.csv,106,task | repo | strict | partners | anchor | signed | covered | pr_shared | unwitnessed | retained | pr_paths | ids | omitted | off | inv | extras | source_count | straddle | missing | kept | upstream | hybrid | pmiss | umiss
+check/sample.csv,21272,task | repo | lang | url | rank | eligible | random300 | prob1000
+check/survivors.csv,13,task | partner | language | identical | branch | paired | other_present | local
+check/traced.csv,16,task | trace | applied | failed | targets | unmapped | ok
+check/workflows.csv,4,trace | present | samebytes
+figures/data/ablation.csv,88,task | release | rep | tests | policy | F | K | added | lost | FtoK | KtoF | diffprod | difftest | start | start_Ft | start_Kt | start_fail | stock | stock_Ft | stock_Kt | stock_fail | trim | trim_Ft | trim_Kt | trim_fail | upstream | upstream_Ft | upstream_Kt | upstream_fail
+figures/data/targets.csv,106,task | repo | language | seen
+legacy/check/ablation.csv,88,task | release | rep | tests | policy | F | K | added | lost | FtoK | KtoF | diffprod | difftest | start | start_Ft | start_Kt | start_fail | stock | stock_Ft | stock_Kt | stock_fail | trim | trim_Ft | trim_Kt | trim_fail | upstream | upstream_Ft | upstream_Kt | upstream_fail
+legacy/check/across.csv,51,repo | task | partner | prod | test | pair_in_new | task_in_old
+legacy/check/branch-files.csv,572,release | task | partner | role | path | kind | basefile | key | url | content
+legacy/check/branches.csv,143,release | task | partner | repo | language | label | samebase | task_base | base_merge | linear | Afiles | Bfiles | Acomplete | Bcomplete | prior | landing | origin | paired | prod_head | prod_merge | test_head | test_merge | head | land | supported | complete | strict | code | seen | F | head_sha | merged_sha
+legacy/check/byte-files.csv,286,release | task | partner | side | file | lang | code | key | url | bytes | forw | back | changed | equal | roundtrip | independent | outcome
+legacy/check/census.csv,3,version | n | repos | with_ids | pairs | bothpaths | time | reuse | prod_inverse | test_inverse | both
+legacy/check/component-names.csv,220,task | rep | tests | id | pattern
+legacy/check/confirmed.csv,143,release | task | partner | repo | language | chain | seen | flag | evidence | cur | partner_files | packed | common | signed | inv | collision | exact_source | exact_both | touch | full_anchor | full_partition | F | K | Fi | Ki | shared | FK | lost | prior | invF | anchor_files | inv_paths | confirmed | both_source | strict | same_F | task_F | partner_F_in_K
+legacy/check/cost-screen.csv,9,trial | release | seconds | n
+legacy/check/direction.csv,330,release | task | partner | repo | language | chain | seen | flag | evidence | cur | partner_files | packed | common | signed | inv | collision | exact_source | exact_both | touch | full_anchor | full_partition | F | K | Fi | Ki | shared | FK | lost | prior | invF | anchor_files | inv_paths
+legacy/check/factories.csv,8,factory_fix | earlier_code_removed | repeat | required | credit | array | dataset | dimensions
+legacy/check/files.csv,286,release | task | partner | side | file | lang | code | key | url
+legacy/check/fullcontrol.csv,16,task | pair | download | allmentioned | signed | prod | test
+legacy/check/independent-counts.csv,3,release | repos | tasks | eligible | pairs | overlap | both
+legacy/check/inverse-files.csv,750,release | repo | left | right | role | path | before | after | before2 | after2
+legacy/check/matches-board.csv,2,left | right | repo | prod | test
+legacy/check/matches-update.csv,8,left | right | repo | prod | test
+legacy/check/matches-v2.csv,155,left | right | repo | prod | test
+legacy/check/merge-overlay.csv,124,task | release | partner | path | field | claimed | base | merged | key | url
+legacy/check/metadata.csv,143,release | task | partner | repo | language | label | samebase | task_base | base_merge | linear | Afiles | Bfiles | Acomplete | Bcomplete | prior | landing | origin | paired
+legacy/check/one-proof.csv,38,task | repo | method | field | file | head_content | land_content | base | head | land
+legacy/check/one-side.csv,860,task | repo | source | url | base | seen | files | state | PR | anchors | prod | tests | Fextra | Kextra | Ftotal | extra_p | extra_t
+legacy/check/one-summary.csv,10,task | repo | method | F | K | samebase | samecount | revert | forward
+legacy/check/pairdirs.csv,330,release | repo | task | base | date | chain | seen_repo | language | flag | url | partner | prod_files | test_files | overlap | samebase | paths
+legacy/check/parts.csv,44,task | rep | tests | passed | Fpass | F | Kpass | K | reward | exit | seconds | patterns
+legacy/check/probes.csv,85,task | item | listed | prior | pattern | added | start-stock | stock-stock | keep-stock | upstream-stock | start-restore | stock-restore | keep-restore | start-upstream | stock-upstream | upstream-upstream
+legacy/check/rebuild-differences.csv,191,task | tests | item | candidate | role | released | earlier | status
+legacy/check/rebuild.csv,66,task | release | tests | rep | newF | newK | original_F | original_K | omitted | added | jointfails | B_pass | B_fail | B_result | B_orig | B_plus | B_lost | D_pass | D_fail | D_result | D_orig | D_plus | D_lost | D_F | D_K | R_pass | R_fail | R_result | R_orig | R_plus | R_lost | U_pass | U_fail | U_result | U_orig | U_plus | U_lost
+legacy/check/regrade.csv,220,task | release | cell | rep | passF | passK | F | K | reward | passed | old | old_pass | old_fail | added | augmented | keys
+legacy/check/requirements.csv,1336,task | name | published | rebuilt
+legacy/check/rule-runs.csv,132,task | release | cell | rep | passed | listed | reward | seconds | exit | fail
+legacy/check/run-summary.csv,220,task | release | prior | cell | rep | required | F | Fp | passed | failed | unknown | allpass | allfail | exit | seconds | parser | parser_pass | parser_fail | parser_open | disagree
+legacy/check/shell.csv,56,task | program | tests | rep | cmd_exit | reward | F | Ft | K | Kt | initial_list | initial_pass | seconds | outcomes | listed | verdict | code
+legacy/check/survivors.csv,13,task | partner | language | identical | branch | paired | other_present | local
+legacy/check/tracked.csv,134,task | repo | language | partner | partner_present | task_present | base_same | same_witness | all_files | paired | flag | F_same | body | paths | matched
+legacy/check/upstream-files.csv,572,release | task | partner | role | path | kind | basefile | key | url
+legacy/check/within-task.csv,124,task | file | field | owned | reversed | same | up_base | base_stock
+legacy/check/workload.csv,15,version | screen | pairs | repos | known | targets | covered
+legacy/predecessors/chain-2813.csv,12,program | checks | repeat | passed | F | prior_K | K_pass | K_fail | unknown | outside | probe_verdict | failed | pytest | sec
+legacy/predecessors/definition-swap.csv,8,target | prior_index | position | repeat | old_on_prior | old_on_later | change | updated_on_later | new_on_later
+legacy/predecessors/derivative-output.csv,100,plan | program | tests | repeat | method | derivative | printed | correct
+legacy/predecessors/reverse-frame.csv,743,chain | repo | position | target | identifiers | edits | file_hit | block_hit | two_sided
+legacy/predecessors/reverse-pairs.csv,8,chain | repo | position | prior | target | source | file_hit | block_hit | two_sided | production | tests | prod_edits | test_edits
+replay-scope.csv,13,task | language | local | published_test_command
+scoring-linkage.csv,7,task | merged_paths_checked | trim_F | trim_K | upstream_F | upstream_K | explicit_preservation_failure_names | remaining_uncredited_names | same_dictionary_of_roles

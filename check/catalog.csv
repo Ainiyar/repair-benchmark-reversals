@@ -1,0 +1,7 @@
+task,table,base_commit,patch,test_patch,install_config,FAIL_TO_PASS,PASS_TO_PASS,problem_statement,cmd
+stac-utils__pystac-208,catalog,1,1,1,1,1,1,1,1
+pyomo__pyomo-2849,catalog,1,1,1,1,1,1,1,1
+openmdao__openmdao-2718,catalog,1,1,1,1,1,1,1,1
+jlowin__fastmcp-284,catalog,1,1,1,1,1,1,1,1
+pyomo__pyomo-2849,update,1,1,0,1,1,1,0,1
+stac-utils__pystac-208,update,1,1,1,1,1,0,0,1

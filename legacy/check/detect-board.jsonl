@@ -1,0 +1,2 @@
+{"repo": "sympy/sympy", "task": "sympy__sympy-28137", "partner": "sympy__sympy-28122", "production": [".mailmap", "sympy/core/mul.py"], "tests": ["sympy/core/tests/test_arit.py"]}
+{"repo": "sympy/sympy", "task": "sympy__sympy-27559", "partner": "sympy__sympy-27512", "production": ["sympy/stats/drv_types.py"], "tests": ["sympy/stats/tests/test_discrete_rv.py"]}

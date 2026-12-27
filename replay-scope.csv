@@ -1,0 +1,14 @@
+task,language,local,published_test_command
+clap-rs__clap-5961,rust,0,cargo test --workspace -- --nocapture
+focus-shift__jollyday-745,java,0,./mvnw test -Djunit.jupiter.execution.parallel.enabled=false -Dstyle.color=never --no-transfer-progress
+goblint__cil-139,ocaml,0,opam exec -- dune runtest --verbose
+graph-gophers__graphql-go-356,go,1,go test -v ./...
+helm__helm-7640,go,0,go test -v ./...
+kinto__kinto-http.py-138,python,1,pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning kinto_http/tests/test_client.py kinto_http/tests/test_session.py
+openmdao__openmdao-3190,python,1,pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning openmdao/components/tests/test_add_subtract_comp.py openmdao/components/tests/test_submodel_comp.py
+platers__obsidian-linter-613,ts,0,npx jest --verbose --no-color
+pyomo__pyomo-2849,python,1,pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning pyomo/contrib/fbbt/tests/test_fbbt.py pyomo/core/tests/unit/test_indexed_slice.py
+python-babel__babel-338,python,1,pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/messages/test_extract.py tests/messages/test_frontend.py tests/messages/test_pofile.py tests/test_dates.py
+rust-lang__cargo-14579,rust,0,cargo test -p cargo -- --nocapture --format pretty
+stac-utils__pystac-208,python,1,pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/extensions/test_version.py tests/test_collection.py tests/test_utils.py
+zh-lx__pinyin-pro-279,ts,1,npx vitest run --reporter=verbose

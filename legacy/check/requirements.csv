@@ -1,0 +1,1337 @@
+task,name,published,rebuilt
+astropenguin__xarray-dataclasses-87,tests/test_metadata.py::test_author,K,K
+astropenguin__xarray-dataclasses-87,tests/test_metadata.py::test_version,F,F
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Annotated-dims0],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Annotated-dims1],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Annotated-dims2],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Annotated-dims3],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Literal-dims1],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Tuple-dims0],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Tuple-dims3],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Tuple-dims4],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Tuple-dims5],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[Tuple-dims6],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dims[t_dims2-dims2],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[Annotated-None0],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[Annotated-None1],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[Annotated-int0],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[Annotated-int1],-,K
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[Any-None],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[Literal-int],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[int-int0],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_get_dtype[int-int1],F,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_unannotate[Annotated-Literal],K,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_unannotate[Literal-Literal],K,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_unannotate[Union-Union],K,-
+astropenguin__xarray-dataclasses-87,tests/test_typing.py::test_unannotate[t_before0-t_after0],F,-
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchContainerTester::test_cannotAddBurnupDays,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchContainerTester::test_containerGetUniv,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchContainerTester::test_loadedUniv,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchTester::test_branchingUniverses,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchTester::test_raiseError,F,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchTester::test_variables,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_branching.py::BranchWithUncsTester::test_valsWithUncs,-,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::ConfigLoaderTester::test_loadNestedConfig,F,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::ConfigLoaderTester::test_loadNestedNonStrict,F,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::ConfigLoaderTester::test_loadSingleLevelConfig,F,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::DefaultSettingsTester::test_cannotChangeDefaults,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::DefaultSettingsTester::test_getDefault,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_expandExtras,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_failAtBadSetting_options,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_failAtBadSettings_type,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_failAtNonexistentSetting,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_fullExtend,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_readerWithUpdatedSettings,K,K
+core-gatech-group__serpent-tools-273,serpentTools/tests/test_settings.py::RCTester::test_returnReaderSettings,K,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test___init__random_seed,K,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test_copula_selection_negative_tau,F,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test_from_dict,K,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test_load_from_file,K,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test_partial_derivative_scalar,K,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test_save,K,K
+dai-lab__copulas-106,tests/copulas/bivariate/test_base.py::TestBivariate::test_to_dict,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestCenterTree::test_first_tree,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestCenterTree::test_first_tree_likelihood,F,-
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestCenterTree::test_get_constraints,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestCenterTree::test_get_tau_matrix,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestCenterTree::test_second_tree_likelihood,F,-
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestDirectTree::test_first_tree,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestDirectTree::test_first_tree_likelihood,F,-
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestDirectTree::test_get_constraints,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestDirectTree::test_get_tau_matrix,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestDirectTree::test_get_tau_matrix_no_edges_empty,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestDirectTree::test_second_tree_likelihood,F,-
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_from_dict,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_get_conditional_uni,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_get_likelihood_no_parents,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_get_likelihood_with_parents,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_identify_eds,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_identify_eds_empty_dependence,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_identify_eds_not_adjacent,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_sort_edge,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_to_dict,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestEdge::test_valid_serialization,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestRegularTree::test_first_tree,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestRegularTree::test_first_tree_likelihood,F,-
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestRegularTree::test_get_constraints,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestRegularTree::test_get_tau_matrix,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestRegularTree::test_second_tree_likelihood,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_from_dict_unfitted_model,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_prepare_next_tree_first_level,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_prepare_next_tree_regular_level,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_serialization_fit_model,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_serialization_unfitted_model,K,K
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_to_dict_fit_model,K,-
+dai-lab__copulas-106,tests/copulas/multivariate/test_tree.py::TestTree::test_to_dict_unfitted_model,K,K
+graph-gophers__graphql-go-356,TestAliases,K,K
+graph-gophers__graphql-go-356,TestArguments,K,K
+graph-gophers__graphql-go-356,TestArguments/1,K,K
+graph-gophers__graphql-go-356,TestArguments/2,K,K
+graph-gophers__graphql-go-356,TestBasic,K,K
+graph-gophers__graphql-go-356,TestComposedFragments,K,K
+graph-gophers__graphql-go-356,TestConnections,K,K
+graph-gophers__graphql-go-356,TestConnections/1,K,K
+graph-gophers__graphql-go-356,TestConnections/2,K,K
+graph-gophers__graphql-go-356,TestConsume,K,K
+graph-gophers__graphql-go-356,TestConsume/comment_after_description_works,K,K
+graph-gophers__graphql-go-356,TestConsume/no_string_descriptions_allowed_in_old_mode,K,K
+graph-gophers__graphql-go-356,TestConsume/simple_string_descriptions_allowed_in_new_mode,K,K
+graph-gophers__graphql-go-356,TestConsume/triple_quote_descriptions_allowed_in_new_mode,K,K
+graph-gophers__graphql-go-356,TestDeprecatedDirective,F,K
+graph-gophers__graphql-go-356,TestDeprecatedDirective/1,F,K
+graph-gophers__graphql-go-356,TestDeprecatedDirective/2,F,K
+graph-gophers__graphql-go-356,TestEmbeddedStruct,K,K
+graph-gophers__graphql-go-356,TestEnums,K,K
+graph-gophers__graphql-go-356,TestEnums/1,K,K
+graph-gophers__graphql-go-356,TestEnums/2,K,K
+graph-gophers__graphql-go-356,TestEnums/3,K,K
+graph-gophers__graphql-go-356,TestEnums/4,K,K
+graph-gophers__graphql-go-356,TestEnums/5,K,K
+graph-gophers__graphql-go-356,TestEnums/6,K,K
+graph-gophers__graphql-go-356,TestErrorPropagation,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/1,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/2,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/3,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/4,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/5,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/6,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/7,F,K
+graph-gophers__graphql-go-356,TestErrorPropagation/8,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists/1,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists/2,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists/3,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists/4,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists/5,F,K
+graph-gophers__graphql-go-356,TestErrorPropagationInLists/6,F,K
+graph-gophers__graphql-go-356,TestErrorWithExtensions,F,K
+graph-gophers__graphql-go-356,TestErrorWithNoExtensions,F,K
+graph-gophers__graphql-go-356,TestFragments,K,K
+graph-gophers__graphql-go-356,TestHelloSnake,F,K
+graph-gophers__graphql-go-356,TestHelloSnake/1,F,K
+graph-gophers__graphql-go-356,TestHelloSnake/2,F,K
+graph-gophers__graphql-go-356,TestHelloSnakeArguments,F,K
+graph-gophers__graphql-go-356,TestHelloSnakeArguments/1,F,K
+graph-gophers__graphql-go-356,TestHelloSnakeArguments/2,F,K
+graph-gophers__graphql-go-356,TestHelloWorld,F,K
+graph-gophers__graphql-go-356,TestHelloWorld/1,F,K
+graph-gophers__graphql-go-356,TestHelloWorld/2,F,K
+graph-gophers__graphql-go-356,TestIncludeDirective,K,K
+graph-gophers__graphql-go-356,TestIncludeDirective/1,K,K
+graph-gophers__graphql-go-356,TestIncludeDirective/2,K,K
+graph-gophers__graphql-go-356,TestInlineFragments,K,K
+graph-gophers__graphql-go-356,TestInlineFragments/1,K,K
+graph-gophers__graphql-go-356,TestInlineFragments/2,K,K
+graph-gophers__graphql-go-356,TestInput,F,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing,-,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing/Inline_Input_struct_missing_field,-,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing/Input_struct_missing_field,-,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing/Mismatching_field_name_for_scalar_input,-,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing/Missing_Args_Wrapper_for_Input_type,-,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing/Missing_Args_Wrapper_for_scalar_input,-,K
+graph-gophers__graphql-go-356,TestInputArguments_failSchemaParsing/Non-input_type_used_with_field_arguments,-,K
+graph-gophers__graphql-go-356,TestIntrospection,K,K
+graph-gophers__graphql-go-356,TestIntrospection/1,K,K
+graph-gophers__graphql-go-356,TestIntrospection/2,K,K
+graph-gophers__graphql-go-356,TestIntrospection/3,K,K
+graph-gophers__graphql-go-356,TestIntrospection/4,K,K
+graph-gophers__graphql-go-356,TestIntrospection/5,K,K
+graph-gophers__graphql-go-356,TestIntrospection/6,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection/1,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection/2,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection/3,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection/4,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection/5,K,K
+graph-gophers__graphql-go-356,TestIntrospectionDisableIntrospection/6,K,K
+graph-gophers__graphql-go-356,TestMaxDepth,K,K
+graph-gophers__graphql-go-356,TestMaxDepth/maxDepth,K,K
+graph-gophers__graphql-go-356,TestMaxDepth/maxDepth+1,K,K
+graph-gophers__graphql-go-356,TestMaxDepth/maxDepth-1,K,K
+graph-gophers__graphql-go-356,TestMaxDepth/off,K,K
+graph-gophers__graphql-go-356,TestMaxDepthFragmentSpreads,K,K
+graph-gophers__graphql-go-356,TestMaxDepthFragmentSpreads/maxDepth,K,K
+graph-gophers__graphql-go-356,TestMaxDepthFragmentSpreads/maxDepth+1,K,K
+graph-gophers__graphql-go-356,TestMaxDepthFragmentSpreads/maxDepth-1,K,K
+graph-gophers__graphql-go-356,TestMaxDepthInlineFragments,K,K
+graph-gophers__graphql-go-356,TestMaxDepthInlineFragments/maxDepth,K,K
+graph-gophers__graphql-go-356,TestMaxDepthInlineFragments/maxDepth+1,K,K
+graph-gophers__graphql-go-356,TestMaxDepthInlineFragments/maxDepth-1,K,K
+graph-gophers__graphql-go-356,TestMaxDepthUnknownFragmentSpreads,K,K
+graph-gophers__graphql-go-356,TestMaxDepthUnknownFragmentSpreads/maxDepthUnknownFragment,K,K
+graph-gophers__graphql-go-356,TestMaxDepthValidation,K,K
+graph-gophers__graphql-go-356,TestMaxDepthValidation/fields,K,K
+graph-gophers__graphql-go-356,TestMaxDepthValidation/fragment,K,K
+graph-gophers__graphql-go-356,TestMaxDepthValidation/inlinefragment,K,K
+graph-gophers__graphql-go-356,TestMaxDepthValidation/off,K,K
+graph-gophers__graphql-go-356,TestMutation,K,K
+graph-gophers__graphql-go-356,TestMutation/1,K,K
+graph-gophers__graphql-go-356,TestMutation/2,K,K
+graph-gophers__graphql-go-356,TestMutation/3,K,K
+graph-gophers__graphql-go-356,TestMutation/4,K,K
+graph-gophers__graphql-go-356,TestMutationOrder,F,K
+graph-gophers__graphql-go-356,TestNilInterface,F,K
+graph-gophers__graphql-go-356,TestPanicAmbiguity,K,K
+graph-gophers__graphql-go-356,TestParse,F,F
+graph-gophers__graphql-go-356,TestParse/Description_is_correctly_parsed_for_non-described_types,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_enum_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_enum_value_already_exists,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_field_already_exists,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_incompatible_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_input,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_input_field_already_exists,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_interface_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_invalid_syntax,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_schema,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_type_already_implements_an_interface,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_type_with_interface_implementation,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_union_already_contains_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_union_contains_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_union_type,K,K
+graph-gophers__graphql-go-356,TestParse/Extend_unknown_type,K,K
+graph-gophers__graphql-go-356,TestParse/Multi-line_comment_is_correctly_parsed,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_implementing_type_without_providing_required_fields,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_interface_definition,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_description_string,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_empty_multi-line_'BlockString'_description,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_multi-line_'BlockString'_description,F,F
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_multi-line_'BlockString'_description_and_ignores_comments,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_simple_multi-line_'BlockString'_description,K,K
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_space-indented_multi-line_'BlockString'_description,F,F
+graph-gophers__graphql-go-356,TestParse/Parses_type_with_un-indented_multi-line_'BlockString'_description,K,K
+graph-gophers__graphql-go-356,TestParseInterfaceDef,K,K
+graph-gophers__graphql-go-356,TestParseInterfaceDef/Parses_simple_interface,K,K
+graph-gophers__graphql-go-356,TestParseObjectDef,K,K
+graph-gophers__graphql-go-356,TestParseObjectDef/Allows_legacy_SDL_interfaces,K,K
+graph-gophers__graphql-go-356,TestParseObjectDef/Parses_type_inheriting_multiple_interfaces,K,K
+graph-gophers__graphql-go-356,TestParseObjectDef/Parses_type_inheriting_multiple_interfaces_with_leading_ampersand,K,K
+graph-gophers__graphql-go-356,TestParseObjectDef/Parses_type_inheriting_single_interface,K,K
+graph-gophers__graphql-go-356,TestRootOperations_invalidSchema,-,K
+graph-gophers__graphql-go-356,TestRootOperations_invalidSchema/Empty_schema,-,K
+graph-gophers__graphql-go-356,TestRootOperations_invalidSchema/Mutation_as_incorrect_type,-,K
+graph-gophers__graphql-go-356,"TestRootOperations_invalidSchema/Mutation_declared_by_schema,_but_type_not_present",-,K
+graph-gophers__graphql-go-356,TestRootOperations_invalidSchema/Query_as_incorrect_type,-,K
+graph-gophers__graphql-go-356,"TestRootOperations_invalidSchema/Query_declared_by_schema,_but_type_not_present",-,K
+graph-gophers__graphql-go-356,"TestRootOperations_invalidSchema/Query_with_custom_name,_schema_omitted",-,K
+graph-gophers__graphql-go-356,TestRootOperations_invalidSubscriptionSchema,-,K
+graph-gophers__graphql-go-356,TestRootOperations_invalidSubscriptionSchema/Subscription_as_incorrect_type,-,K
+graph-gophers__graphql-go-356,"TestRootOperations_invalidSubscriptionSchema/Subscription_declared_by_schema,_but_type_not_present",-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/1,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/2,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/3,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/4,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/5,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/6,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSchema/7,-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSubscriptionSchema,-,K
+graph-gophers__graphql-go-356,"TestRootOperations_validSubscriptionSchema/Custom_name,_schema_omitted",-,K
+graph-gophers__graphql-go-356,"TestRootOperations_validSubscriptionSchema/Custom_name,_schema_required",-,K
+graph-gophers__graphql-go-356,"TestRootOperations_validSubscriptionSchema/Default_name,_schema_omitted",-,K
+graph-gophers__graphql-go-356,TestRootOperations_validSubscriptionSchema/Explicit_schema_without_subscription_field,-,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/ok,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/parse_errors,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/schema_without_resolver_errors,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/subscribe_to_query_succeeds,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/subscription_resolver_can_error,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/subscription_resolver_can_error_optional_event,F,K
+graph-gophers__graphql-go-356,TestSchemaSubscribe/subscription_resolver_can_error_optional_msg,F,K
+graph-gophers__graphql-go-356,TestSchema_Exec_without_resolver,F,K
+graph-gophers__graphql-go-356,TestSchema_Exec_without_resolver/schema_without_resolver_errors,F,K
+graph-gophers__graphql-go-356,TestSchema_ToJSON,F,K
+graph-gophers__graphql-go-356,TestSchema_ToJSON/Social_Schema,F,K
+graph-gophers__graphql-go-356,TestSchema_ToJSON/Star_Wars_Schema,F,K
+graph-gophers__graphql-go-356,TestSchema_ToJSON/Star_Wars_Schema_without_Resolver,F,K
+graph-gophers__graphql-go-356,TestServeHTTP,K,K
+graph-gophers__graphql-go-356,TestSkipDirective,K,K
+graph-gophers__graphql-go-356,TestSkipDirective/1,K,K
+graph-gophers__graphql-go-356,TestSkipDirective/2,K,K
+graph-gophers__graphql-go-356,TestSubscriptions_In_Exec,F,K
+graph-gophers__graphql-go-356,TestTime,F,K
+graph-gophers__graphql-go-356,TestTypeName,K,K
+graph-gophers__graphql-go-356,TestTypeName/1,K,K
+graph-gophers__graphql-go-356,TestTypeName/2,K,K
+graph-gophers__graphql-go-356,TestUnexportedField,F,K
+graph-gophers__graphql-go-356,TestUnexportedMethod,F,K
+graph-gophers__graphql-go-356,TestValidate,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/anon_operation_with_a_mutation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/anon_operation_with_a_subscription,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/anon_operation_with_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/multiple_anon_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/multiple_named_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/no_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Anonymous_operation_must_be_alone/one_anon_operation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Arguments_have_valid_type/invalid_enum_constant_in_query_text,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Arguments_have_valid_type/optional_enum_constant_in_query,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Arguments_have_valid_type/valid_enum_constant_in_query,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/different_duplicate_directives_in_one_location,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/duplicate_directives_in_many_locations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/duplicate_directives_in_one_location,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/many_duplicate_directives_in_one_location,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/no_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/same_directives_in_different_locations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/same_directives_in_similar_locations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/unique_directives_in_different_locations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Directives_Are_Unique_Per_Location/unique_directives_in_same_locations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Aliased_field_target_not_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Aliased_interface_field_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Aliased_lying_field_target_not_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Aliased_object_field_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Defined_on_implementors_but_not_on_interface,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Defined_on_implementors_queried_on_union,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Direct_field_selection_on_union,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Field_not_defined_on_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Field_not_defined_on_inline_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Ignores_deeply_unknown_field,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Ignores_fields_on_unknown_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Interface_field_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Lying_alias_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Meta_field_selection_on_union,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Not_defined_on_interface,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Object_field_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/Sub-field_not_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/reports_errors_when_type_is_known_again,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fields_on_correct_type/valid_field_in_inline_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/enum_is_invalid_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/inline_fragment_without_type_is_valid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/input_object_is_invalid_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/interface_is_valid_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/object_is_valid_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/object_is_valid_inline_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/scalar_is_invalid_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/scalar_is_invalid_inline_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Fragments_on_composite_types/union_is_valid_fragment_type,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_directives/with_known_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_directives/with_many_unknown_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_directives/with_misplaced_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_directives/with_no_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_directives/with_unknown_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_directives/with_well_placed_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_fragment_names/known_fragment_names_are_valid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_fragment_names/unknown_fragment_names_are_invalid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_type_names/known_type_names_are_valid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Known_type_names/unknown_type_names_are_invalid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/does_not_false_positive_on_unknown_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/double_spread_within_abstract_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_deeply,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_deeply_and_immediately,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_deeply_two_paths,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_deeply_two_paths_--_alt_traverse_order,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_directly,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_directly_within_inline_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_indirectly,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_indirectly_reports_opposite_order,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/no_spreading_itself_indirectly_within_inline_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/single_reference_is_valid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/spreading_recursively_within_field_fails,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/spreading_twice_indirectly_is_not_circular,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_circular_fragment_spreads/spreading_twice_is_not_circular,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/all_variables_deeply_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/all_variables_deeply_in_inline_fragments_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/all_variables_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/all_variables_in_fragments_deeply_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/multiple_undefined_variables_produce_multiple_errors,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/multiple_variables_in_fragments_not_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/multiple_variables_not_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/single_variable_in_fragment_not_defined_by_multiple_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_in_fragment_not_defined_by_operation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_in_fragment_not_defined_by_un-named_query,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_in_fragment_used_by_other_operation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_not_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_not_defined_by_un-named_query,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_within_fragments_defined_in_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_within_recursive_fragment_defined,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variable_within_single_fragment_defined_in_multiple_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_undefined_variables/variables_in_fragment_not_defined_by_multiple_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_fragments/all_fragment_names_are_used,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_fragments/all_fragment_names_are_used_by_multiple_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_fragments/contains_unknown_and_undef_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_fragments/contains_unknown_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_fragments/contains_unknown_fragments_with_ref_cycle,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/multiple_variables_not_used,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/multiple_variables_not_used_in_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/uses_all_variables,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/uses_all_variables_deeply,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/uses_all_variables_deeply_in_inline_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/uses_all_variables_in_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/variable_not_used,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/variable_not_used_by_fragment_used_by_other_operation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/variable_not_used_by_unreferenced_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/variable_not_used_in_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/variable_used_by_fragment_in_multiple_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_No_unused_variables/variable_used_by_recursive_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/Alias_masking_direct_field_access,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/Same_aliases_allowed_on_non-overlapping_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/Same_aliases_with_different_field_targets,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/allows_different_args_where_no_conflict_is_possible,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/conflicting_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/deep_conflict,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/deep_conflict_with_multiple_issues,K,K
+graph-gophers__graphql-go-356,"TestValidate/Validate:_Overlapping_fields_can_be_merged/different_args,_second_adds_an_argument",K,K
+graph-gophers__graphql-go-356,"TestValidate/Validate:_Overlapping_fields_can_be_merged/different_args,_second_missing_an_argument",K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/different_args_with_different_aliases,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/different_directives_with_different_aliases,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/different_skip/include_directives_accepted,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/does_not_infinite_loop_on_immediately_recursive_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/does_not_infinite_loop_on_recursive_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/does_not_infinite_loop_on_transitively_recursive_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/encounters_conflict_in_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/finds_invalid_case_even_with_immediately_recursive_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/identical_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/identical_fields_with_identical_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/identical_fields_with_identical_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/ignores_unknown_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/reports_deep_conflict_in_nested_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/reports_deep_conflict_to_nearest_common_ancestor,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/reports_deep_conflict_to_nearest_common_ancestor_in_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/reports_each_conflict_once,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/allows_inline_typeless_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/allows_non-conflicting_overlaping_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/compares_deep_types_including_list,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/compatible_return_shapes_on_different_return_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/conflicting_return_types_which_potentially_overlap,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/disallows_differing_deep_return_types_despite_no_overlap,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/disallows_differing_return_type_list_despite_no_overlap,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/disallows_differing_return_type_list_despite_no_overlap#01,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/disallows_differing_return_type_nullability_despite_no_overlap,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/disallows_differing_return_types_despite_no_overlap,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/ignores_unknown_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/same_wrapped_scalar_return_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/return_types_must_be_unambiguous/works_for_field_names_that_are_JS_keywords,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/unique_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Overlapping_fields_can_be_merged/very_deep_conflict,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Directive_arguments/ignores_unknown_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Directive_arguments/with_directive_with_missing_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Directive_arguments/with_directives_of_valid_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Invalid_non-nullable_value/Incorrect_value_and_missing_argument,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Invalid_non-nullable_value/Missing_multiple_non-nullable_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Invalid_non-nullable_value/Missing_one_non-nullable_argument,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/All_reqs_and_opts_on_mixedList,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/Arg_on_optional_arg,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/Multiple_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/Multiple_args_reverse_order,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/Multiple_reqs_and_one_opt_on_mixedList,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/Multiple_reqs_on_mixedList,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/No_Arg_on_optional_arg,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/No_args_on_multiple_optional,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/One_arg_on_multiple_optional,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/Valid_non-nullable_value/Second_arg_on_multiple_optional,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Provided_required_arguments/ignores_unknown_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/Scalar_selection_not_allowed_with_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/Scalar_selection_not_allowed_with_directives_and_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/interface_type_missing_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/object_type_missing_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/scalar_selection_not_allowed_on_Boolean,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/scalar_selection_not_allowed_on_Enum,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/scalar_selection_not_allowed_with_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/valid_scalar_selection,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Scalar_leafs/valid_scalar_selection_with_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/argument_on_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/argument_on_field,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/duplicate_directive_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/duplicate_field_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/many_duplicate_directive_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/many_duplicate_field_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/multiple_directive_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/multiple_field_arguments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/no_arguments_on_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/no_arguments_on_field,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/same_argument_on_field_and_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/same_argument_on_two_directives,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_argument_names/same_argument_on_two_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/fragment_and_operation_named_the_same,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/fragments_named_the_same,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/fragments_named_the_same_without_being_referenced,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/inline_fragments_are_always_unique,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/many_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/no_fragments,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_fragment_names/one_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_input_field_names/allows_for_nested_input_objects_with_similar_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_input_field_names/duplicate_input_object_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_input_field_names/input_object_with_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_input_field_names/many_duplicate_input_object_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_input_field_names/multiple_input_object_fields,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_input_field_names/same_input_object_within_two_args,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/fragment_and_operation_named_the_same,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/multiple_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/multiple_operations_of_different_types,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/multiple_operations_of_same_name,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/multiple_ops_of_same_name_of_different_types_(mutation),K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/multiple_ops_of_same_name_of_different_types_(subscription),K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/no_operations,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/one_anon_operation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_operation_names/one_named_operation,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_variable_names/duplicate_variable_names,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Unique_variable_names/unique_variable_names,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean!_=>_Boolean,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean!_=>_Boolean!_in_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean!_=>_Boolean_within_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean_=>_Boolean,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean_=>_Boolean!_in_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean_=>_Boolean!_in_directive_with_default,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean_=>_Boolean_within_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Boolean_=>_Boolean_within_fragment#01,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/ComplexInput_=>_ComplexInput,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/ComplexInput_=>_ComplexInput_in_field_position,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Int_=>_Int!,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Int_=>_Int!_with_default,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Int_=>_Int!_within_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/Int_=>_Int!_within_nested_fragment,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/String!_=>_[String]_in_item_position,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/String_=>_Boolean!_in_directive,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/String_=>_[String],K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/String_=>_[String]_in_item_position,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/String_over_Boolean,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/[String!]_=>_[String],K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/[String]_=>_[String!],K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_in_allowed_positions/[String]_=>_[String],K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_input_types/input_types_are_valid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_are_input_types/output_types_are_invalid,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/input_type_with_invalid_enum_constant_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/input_type_with_invalid_input_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/input_type_with_nested_input_string_from_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/input_type_with_nested_input_string_list_from_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/input_type_with_nested_input_string_list_with_single_value_from_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/input_type_with_optional_enum_constant_variable_null,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/invalid_enum_array_constant_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/invalid_enum_constant_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/list_with_list_value_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/list_with_single_value_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/number_as_enum,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/optional_enum_constant_variable_null,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/string_as_enum_array_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/valid_enum_array_constant_in_variable,K,K
+graph-gophers__graphql-go-356,TestValidate/Validate:_Variables_have_valid_type/valid_enum_constant_in_variable,K,K
+graph-gophers__graphql-go-356,TestVariables,K,K
+graph-gophers__graphql-go-356,TestVariables/1,K,K
+graph-gophers__graphql-go-356,TestVariables/2,K,K
+graph-gophers__graphql-go-356,TestVariables/3,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_bucket_names_are_slugified,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_delete_bucket_handles_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_delete_bucket_returns_the_contained_data,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_delete_is_issued_on_list_deletion,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_get_is_issued_on_list_retrieval,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_get_is_issued_on_retrieval,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_get_or_create_dont_raise_in_case_of_conflict,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_get_or_create_raise_in_other_cases,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_http_500_raises_an_error,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_patch_is_issued_on_patch,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_permissions_are_retrieved,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_put_is_issued_on_creation,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_put_is_issued_on_update,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_unexisting_bucket_raises,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::BucketTest::test_update_bucket_handles_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_batch_options_are_transmitted,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_batch_raises_exception,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_batch_raises_exception_if_subrequest_failed,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_auth,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_auth_and_server_url,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_auth_and_server_url_bucket_and_collection,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_existing_session,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_new_bucket_and_collection,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_new_session,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_clone_with_server_url,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_is_represented_properly_with_bucket,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_is_represented_properly_with_bucket_and_collection,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_is_represented_properly_without_bucket,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_uses_default_bucket_if_not_specified,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_client_uses_passed_bucket_if_specified,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_context_manager_works_as_expected,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_pages_option_limits_bucket_group_and_collection_retrieval,F,F
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::ClientTest::test_server_info,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_can_be_deleted,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_can_delete_all_its_records,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_creation_issues_an_http_put,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_delete_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_delete_if_match_not_included_if_not_safe,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_names_are_slugified,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_update_issues_an_http_put,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_collection_update_use_an_if_match_header,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_create_collection_raises_a_special_error_on_403,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_data_can_be_sent_on_creation,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_delete_is_issued_on_list_deletion,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_get_collections_returns_the_list_of_collections,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_get_or_create_doesnt_raise_in_case_of_conflict,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_get_or_create_raise_in_other_cases,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_patch_collection_handles_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_patch_collection_issues_an_http_patch,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::CollectionTest::test_update_handles_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_collection_argument_takes_precedence,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_collection_can_delete_a_record,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_collection_can_retrieve_all_records,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_collection_can_retrieve_records_timestamp,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_create_record_raises_a_special_error_on_403,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_creation_doesnt_add_if_none_match_when_overwrite,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_creation_sends_if_none_match_by_default,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_data_and_permissions_are_added_on_create,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_generated_record_id_is_an_uuid,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_get_or_create_doesnt_raise_in_case_of_conflict,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_get_or_create_raise_in_other_cases,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_pagination_is_followed,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_pagination_is_followed_for_number_of_pages,F,F
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_pagination_is_not_followed_if_limit_is_specified,F,F
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_pagination_supports_if_none_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_patch_record_uses_the_patch_method,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_record_delete_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_record_delete_if_match_not_included_if_not_safe,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_record_id_is_derived_from_data_if_present,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_record_id_is_given_after_creation,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_record_issues_a_request_on_retrieval,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_records_handles_permissions,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_records_issues_a_request_on_delete,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_records_timestamp_is_cached,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_records_timestamp_is_cached_per_collection,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_update_record_gets_the_id_from_data_if_exists,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_update_record_handles_if_match,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_client.py::RecordTest::test_update_record_raises_if_no_id_is_given,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_can_retry_several_times,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_does_not_retry_by_default,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_does_not_retry_if_successful,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_does_not_retry_on_400_errors,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_does_not_wait_if_retry_after_header_is_not_present,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_fails_if_retry_exhausted,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_forced_retry_after_overrides_value_of_header,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_next_request_without_the_header_clear_the_backoff,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_raises_exception_if_backoff_time_not_spent,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_succeeds_on_retry,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_waits_if_retry_after_header_is_present,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::RetryRequestTest::test_waits_if_retry_after_is_forced,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_bad_http_status_raises_exception,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_bad_http_status_raises_exception_even_in_case_of_invalid_json_response,-,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_body_is_none_on_304,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_creates_a_session_if_needed,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_creation_fails_if_session_and_server_url,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_initialization_fails_on_missing_args,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_no_auth_is_used_by_default,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_no_payload_is_sent_on_get_requests,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_passed_data_is_encoded_to_json,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_passed_data_is_passed_as_is_when_files_are_posted,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_passed_permissions_is_added_in_the_payload,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_payload_is_sent_on_put_requests,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_requests_arguments_are_forwarded,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_session_injects_auth_on_requests,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_url_is_used_if_schema_is_present,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_use_given_session_if_provided,K,K
+kinto__kinto-http.py-138,kinto_http/tests/test_session.py::SessionTest::test_uses_specified_server_url,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__add_default_workers,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__add_live_market,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_cleared_markets,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_cleared_orders,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_close_market,F,F
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_close_market_no_market,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_current_orders,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_custom_event,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_end_flumine,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_market_books,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_market_catalogue,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_market_orders,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_order_package,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_order_package_controls,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_order_package_empty,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test__process_raw_data,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_add_client_control,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_add_logging_control,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_add_market_middleware,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_add_strategy,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_add_trading_control,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_add_worker,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_enter_exit,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_info,F,F
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_init,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_log_control,K,K
+liampauling__flumine-200,tests/test_baseflumine.py::BaseFlumineTest::test_run,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_keep_alive,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_login,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_logout,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_min_bet_payout,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_min_bet_size,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_min_bsp_liability,K,K
+liampauling__flumine-200,tests/test_clients.py::BacktestClientTest::test_update_account_details,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_add_execution,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_info,F,F
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_init,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_keep_alive,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_login,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_logout,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_min_bet_payout,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_min_bet_size,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_min_bsp_liability,K,K
+liampauling__flumine-200,tests/test_clients.py::BaseClientTest::test_update_account_details,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test__get_account_details,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test__get_account_funds,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_keep_alive,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_login,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_login_no_certs,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_logout,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bet_payout,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bet_payout_ac_none,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bet_payout_none,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bet_size,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bet_size_ac_none,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bet_size_none,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bsp_liability,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bsp_liability_ac_none,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_min_bsp_liability_none,K,K
+liampauling__flumine-200,tests/test_clients.py::BetfairClientTest::test_update_account_details,K,K
+liampauling__flumine-200,tests/test_clients.py::ClientsTest::test_exchange_type,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test__increment_stream_id,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_client_betfair,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_client_no_order_stream,-,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_client_simulated,F,-
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_historical_stream,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_historical_stream_old,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_stream_new,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_add_stream_old,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_call,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_call_backtest,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_call_backtest_no_markets,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_call_data_stream,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_init,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_iter,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_len,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_start,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_start_backtest,K,K
+liampauling__flumine-200,tests/test_streams.py::StreamsTest::test_stop,K,K
+liampauling__flumine-200,tests/test_streams.py::TestBaseStream::test_betting_client,K,K
+liampauling__flumine-200,tests/test_streams.py::TestBaseStream::test_client,K,K
+liampauling__flumine-200,tests/test_streams.py::TestBaseStream::test_handle_output,K,K
+liampauling__flumine-200,tests/test_streams.py::TestBaseStream::test_init,K,K
+liampauling__flumine-200,tests/test_streams.py::TestBaseStream::test_run,K,K
+liampauling__flumine-200,tests/test_streams.py::TestBaseStream::test_stop,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_flumine_listener,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_flumine_market_stream,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_flumine_market_stream_market_closed,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_flumine_race_stream,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_flumine_stream,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_flumine_stream_on_process,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_init,K,K
+liampauling__flumine-200,tests/test_streams.py::TestDataStream::test_run,K,K
+liampauling__flumine-200,tests/test_streams.py::TestHistoricalStream::test_create_generator,K,K
+liampauling__flumine-200,tests/test_streams.py::TestHistoricalStream::test_handle_output,K,K
+liampauling__flumine-200,tests/test_streams.py::TestHistoricalStream::test_init,K,K
+liampauling__flumine-200,tests/test_streams.py::TestHistoricalStream::test_run,K,K
+liampauling__flumine-200,tests/test_streams.py::TestMarketStream::test_init,K,K
+liampauling__flumine-200,tests/test_streams.py::TestOrderStream::test_init,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompNx1::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompNx1::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompNx3::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompNx3::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompScalars::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompScalars::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractCompTags::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractInit::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractInit::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractMIMO::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractMIMO::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractMultipleInputs::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractMultipleInputs::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractScalingFactors::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractScalingFactors::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractUnits::test_partials,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestAddSubtractUnits::test_results,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestDuplicateWarning::test_if_warning,F,F
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestFeature::test,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestForExceptions::test_for_bad_input_set,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_add_subtract_comp.py::TestForExceptions::test_for_bad_scale_factors,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelColoring::test_submodel_inner_coloring,-,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelColoring::test_submodel_inner_outer_coloring,-,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_add_io_after_setup,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_add_io_before_setup,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_add_io_meta_override,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_complex_step_across_submodel,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_invalid_io,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_multiple_setups,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_multiple_submodel_setups,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_no_io,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_problem_property,-,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_submodel_comp,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_subprob_solver_print,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_unconnected_same_var,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_variable_alias,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelComp::test_wildcard,K,K
+openmdao__openmdao-3190,openmdao/components/tests/test_submodel_comp.py::TestSubmodelOpt::test_submodel_with_opt,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_abs,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_acos,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_add,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_always_feasible,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_asin,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_atan,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_binary,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_compute_expr_bounds,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_cos,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_div1,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_div2,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_encountered_bugs1,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_encountered_bugs2,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_encountered_bugs3,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_exp,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_fixed_var,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_inf_bounds_on_expr,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_iteration_limit,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_linear_expression,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_log,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_log10,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_long_linear_expression,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_long_linear_expression2,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_long_sum,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_mul,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_multiple_constraints,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_multiple_constraints2,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_named_expr,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_negative_power,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_pow1,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_pow2,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_pow4,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_pow5,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_quadratic_as_product,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_sin,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_skip_unknown_expression1,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_skip_unknown_expression2,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_sqrt,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_sub1,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_sub2,-,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_tan,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_x_cubed,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_x_pow_minus_2,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_x_pow_minus_3,K,K
+pyomo__pyomo-2849,pyomo/contrib/fbbt/tests/test_fbbt.py::TestFBBT::test_x_sq,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_UnknownSetDimen,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_any_slice,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_clone_on_model,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_compare_1dim_slice,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_component_function_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_delattr_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_delitem_component,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_delitem_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_duplicate,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_empty_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_flatten_false,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_hash_eqality,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_invalid_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_iterators,F,F
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_nested_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_noncomponent_function_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_nondim_set,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_nonterminal_slice,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_pickle_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_setattr_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_setitem_component,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_setitem_slices,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_simple_getitem,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_simple_getslice,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_slice_to_componentdata,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_str,K,K
+pyomo__pyomo-2849,pyomo/core/tests/unit/test_indexed_slice.py::TestComponentSlices::test_wildcard_slice,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractJavaScriptTestCase::test_ignore_function_definitions,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractJavaScriptTestCase::test_message_with_line_comment,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractJavaScriptTestCase::test_message_with_multiline_comment,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractJavaScriptTestCase::test_misplaced_comments,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractJavaScriptTestCase::test_simple_extract,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractJavaScriptTestCase::test_various_calls,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_comment_tag,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_comment_tag_multiline,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_comment_tag_with_leading_space,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_comment_tags_not_on_start_of_comment,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_comments_with_calls_that_spawn_multiple_lines,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_concatenated_strings,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_declarations,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_different_signatures,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_extract_strip_comment_tags,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_invalid_translator_comments,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_invalid_translator_comments2,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_invalid_translator_comments3,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_multiline,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_multiline_strings,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_multiple_comment_tags,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_nested_calls,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_nested_comments,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_npgettext,-,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_translator_comments_with_previous_non_translator_comments,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_triple_quoted_strings,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_two_succeeding_comments,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_unicode_string_arg,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_utf8_bom_with_latin_magic_comment_fails,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_utf8_message,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_utf8_message_with_magic_comment,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_utf8_message_with_utf8_bom,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_utf8_message_with_utf8_bom_and_magic_comment,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractPythonTestCase::test_utf8_raw_strings_match_unicode_strings,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractTestCase::test_different_signatures,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractTestCase::test_empty_string_msgid,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractTestCase::test_extract_allows_callable,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractTestCase::test_invalid_extract_method,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractTestCase::test_invalid_filter,K,K
+python-babel__babel-338,tests/messages/test_extract.py::ExtractTestCase::test_warn_if_empty_string_msgid_found_in_context_aware_extraction_method,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_compile_catalog,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_compile_catalog_multidomain,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_compile_catalog_with_more_than_2_plural_forms,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_compile_fuzzy_catalog,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_extract_with_default_mapping,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_extract_with_exact_file,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_extract_with_mapping_file,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_frontend_can_log_to_predefined_handler,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_help,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_init_more_than_2_plural_forms,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_init_singular_plural_forms,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_init_with_output_dir,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_no_duplicated_output_for_multiple_runs,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_update,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CommandLineInterfaceTestCase::test_usage,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CompileCatalogTestCase::test_no_directory_or_input_file_specified,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::CompileCatalogTestCase::test_no_directory_or_output_file_specified,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_both_sort_output_and_sort_by_file,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_extraction_with_default_mapping,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_extraction_with_mapping_dict,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_extraction_with_mapping_file,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_input_dirs_is_alias_for_input_paths,-,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_input_dirs_is_mutually_exclusive_with_input_paths,-,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_input_paths_handle_spaces_after_comma,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_input_paths_is_treated_as_list,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_invalid_file_or_dir_input_path,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_neither_default_nor_custom_keywords,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::ExtractMessagesTestCase::test_no_output_file_specified,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_correct_init_more_than_2_plurals,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_correct_init_singular_plural_forms,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_keeps_catalog_non_fuzzy,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_no_input_file,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_no_locale,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_supports_no_wrap,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_supports_width,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::InitCatalogTestCase::test_with_output_dir,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::test_parse_keywords,K,K
+python-babel__babel-338,tests/messages/test_frontend.py::test_parse_mapping,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::PofileFunctionsTestCase::test_denormalize_on_msgstr_without_empty_first_line,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::PofileFunctionsTestCase::test_unescape,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::PofileFunctionsTestCase::test_unescape_of_quoted_newline,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_applies_specified_encoding_during_read,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_fuzzy_header,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_header_entry,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_more_than_two_plural_forms,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_not_fuzzy_header,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_obsolete_message,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_obsolete_message_ignored,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_plural_with_square_brackets,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_preserve_domain,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_preserve_locale,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_read_multiline,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_single_plural_form,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_singular_plural_form,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_with_context,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::ReadPoTestCase::test_with_context_two,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_duplicate_comments,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_file_sorted_po,-,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_file_with_no_lineno,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_join_locations,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_no_wrap_and_width_behaviour_on_comments,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_po_with_multiline_obsolete_message,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_po_with_obsolete_message,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_po_with_obsolete_message_ignored,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_po_with_previous_msgid,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_po_with_previous_msgid_plural,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_pot_with_translator_comments,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_silent_location_fallback,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_sorted_po,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_wrap_locations_with_hyphens,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_wrap_long_lines,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_wrap_long_lines_in_header,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_wrap_long_lines_with_long_word,K,K
+python-babel__babel-338,tests/messages/test_pofile.py::WritePoTestCase::test_write_po_file_with_specified_charset,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_abbreviated_month_alias,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_week_in_month,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_week_in_month_first,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_week_in_month_last,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_year,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_year_first,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_year_last,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_day_of_year_works_with_datetime,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_fractional_seconds,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_fractional_seconds_zero,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_hour_formatting,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_local_day_of_week,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_local_day_of_week_standalone,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_milliseconds_in_day,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_milliseconds_in_day_zero,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_month_context,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_quarter_format,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_timezone_gmt,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_timezone_location_format,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_timezone_name,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_timezone_rfc822,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_timezone_walltime_long,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_timezone_walltime_short,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_week_of_month_first,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_week_of_month_last,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_week_of_year_first,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_week_of_year_first_with_year,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_week_of_year_last,K,K
+python-babel__babel-338,tests/test_dates.py::DateTimeFormatTestCase::test_week_of_year_last_us_extra_week,K,K
+python-babel__babel-338,tests/test_dates.py::FormatDateTestCase::test_with_day_of_year_in_pattern_and_datetime_param,K,K
+python-babel__babel-338,tests/test_dates.py::FormatDateTestCase::test_with_time_fields_in_pattern,K,K
+python-babel__babel-338,tests/test_dates.py::FormatDateTestCase::test_with_time_fields_in_pattern_and_datetime_param,K,K
+python-babel__babel-338,tests/test_dates.py::FormatDatetimeTestCase::test_timezone_formats,F,F
+python-babel__babel-338,tests/test_dates.py::FormatDatetimeTestCase::test_with_float,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimeTestCase::test_with_date_fields_in_pattern,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimeTestCase::test_with_date_fields_in_pattern_and_datetime_param,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimeTestCase::test_with_float,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimeTestCase::test_with_naive_datetime_and_tzinfo,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimedeltaTestCase::test_direction_adding,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimedeltaTestCase::test_format_invalid,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimedeltaTestCase::test_format_narrow,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimedeltaTestCase::test_small_value_with_granularity,K,K
+python-babel__babel-338,tests/test_dates.py::FormatTimedeltaTestCase::test_zero_seconds,K,K
+python-babel__babel-338,tests/test_dates.py::TimeZoneAdjustTestCase::test_can_format_time_with_non_pytz_timezone,K,K
+python-babel__babel-338,tests/test_dates.py::test_datetime_format_get_week_number,K,K
+python-babel__babel-338,tests/test_dates.py::test_format_current_moment,K,K
+python-babel__babel-338,tests/test_dates.py::test_format_date,K,K
+python-babel__babel-338,tests/test_dates.py::test_format_datetime,K,K
+python-babel__babel-338,tests/test_dates.py::test_format_skeleton,K,K
+python-babel__babel-338,tests/test_dates.py::test_format_time,K,K
+python-babel__babel-338,tests/test_dates.py::test_format_timedelta,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_date_format,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_datetime_format,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_day_names,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_era_names,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_month_names,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_period_names,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_quarter_names,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_time_format,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_timezone_gmt,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_timezone_location,K,K
+python-babel__babel-338,tests/test_dates.py::test_get_timezone_name,K,K
+python-babel__babel-338,tests/test_dates.py::test_lithuanian_long_format,K,K
+python-babel__babel-338,tests/test_dates.py::test_parse_date,K,K
+python-babel__babel-338,tests/test_dates.py::test_parse_pattern,K,K
+python-babel__babel-338,tests/test_dates.py::test_parse_time,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_1,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_2,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_3,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_4,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_5,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_6,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_7,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::TestCases::test_case_8,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::VersionCollectionExtTest::test_full_copy,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::VersionCollectionExtTest::test_stac_extensions,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::VersionItemExtTest::test_full_copy,K,K
+stac-utils__pystac-208,tests/extensions/test_version.py::VersionItemExtTest::test_stac_extensions,K,K
+stac-utils__pystac-208,tests/test_collection.py::CollectionTest::test_eo_items_are_heritable,K,K
+stac-utils__pystac-208,tests/test_collection.py::CollectionTest::test_extra_fields,K,K
+stac-utils__pystac-208,tests/test_collection.py::CollectionTest::test_read_eo_items_are_heritable,K,K
+stac-utils__pystac-208,tests/test_collection.py::CollectionTest::test_spatial_extent_from_coordinates,K,K
+stac-utils__pystac-208,tests/test_collection.py::CollectionTest::test_supplying_href_in_init_does_not_fail,-,K
+stac-utils__pystac-208,tests/test_collection.py::CollectionTest::test_update_extents,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_1,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_2,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_3,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_4,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_5,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_6,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_7,K,K
+stac-utils__pystac-208,tests/test_collection.py::TestCases::test_case_8,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_datetime_to_str,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_geojson_bbox,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_is_absolute_href,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_is_absolute_href_windows,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_make_absolute_href,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_make_absolute_href_on_vsitar,F,F
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_make_absolute_href_windows,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_make_relative_href,K,K
+stac-utils__pystac-208,tests/test_utils.py::UtilsTest::test_make_relative_href_windows,K,K
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]pattern first keeps non-Chinese tokens whole,F,F
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]test all,K,K
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]test all consecutive nonZh,F,F
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]test all removeNonZh,K,K
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]test all with nonZh,F,F
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]非中文和中文混合,K,K
+zh-lx__pinyin-pro-279,test/all.test.js > all > [all]非中文：字母,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]好好,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]拼音+非汉字字符串,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]拼音+非汉字数组,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]正常拼音1,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]正常拼音字符串,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]正常拼音数组,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]正常拼音数组1,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]空字符串,K,K
+zh-lx__pinyin-pro-279,test/basic.test.js > basic > [basic]空数组,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]array,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]array others,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]default,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]format noen,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]numToSymbol,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]numToSymbol abnormal,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]numToSymbol iu,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]separator,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]special tone,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]string others,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]symbolToNum,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]toneNone,K,K
+zh-lx__pinyin-pro-279,test/convert.test.js > convert > [convert]v,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > custom abnormal > [custom]custom abnormal1,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > custom for multiple > [custom]custom multiple duplicated,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > custom for multiple > [custom]custom multiple replace,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > custom for multiple > [custom]custom multiple1,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > custom for multiple > [custom]custom multiple2,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > custom for polyphonic > [custom]custom polyphonic1,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom] ac high level,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom] double unicode1,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom] double unicode2,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom none,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom with multiple,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom with surname,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom1,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom2,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom3,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom4,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]custom>5,K,K
+zh-lx__pinyin-pro-279,test/custom.test.js > customConfig > [custom]customs,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]2 unicode dict,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]array dict,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]dict handle add,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]dict handle replace,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]string dict,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]undefined dict,K,K
+zh-lx__pinyin-pro-279,test/dict.test.js > addDict > [addDict]unnamed dict,K,K
+zh-lx__pinyin-pro-279,test/double-unicode.test.js > double unicode > [double unicode]base,K,K
+zh-lx__pinyin-pro-279,test/double-unicode.test.js > double unicode > [double unicode]dp consecutive,K,K
+zh-lx__pinyin-pro-279,test/double-unicode.test.js > double unicode > [double unicode]dpdp,K,K
+zh-lx__pinyin-pro-279,test/double-unicode.test.js > double unicode > [double unicode]dpdpdp consecutive,K,K
+zh-lx__pinyin-pro-279,test/double-unicode.test.js > double unicode > [double unicode]with pinyin,K,K
+zh-lx__pinyin-pro-279,test/external-api.test.js > final > [external]getFinalParts,K,K
+zh-lx__pinyin-pro-279,test/external-api.test.js > final > [external]getNumOfTone,K,K
+zh-lx__pinyin-pro-279,test/external-api.test.js > final > [external]initial and final,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]body,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]head,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]no head,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]no head body,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]no tail,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]special-u,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]special-uan,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]special-ue,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]special-un,K,K
+zh-lx__pinyin-pro-279,test/final.test.js > final > [final]tail,K,K
+zh-lx__pinyin-pro-279,test/get-num-of-tone.test.js > [get-num-of-tone]getNumOfTone > no tone,K,K
+zh-lx__pinyin-pro-279,test/get-pinyin.test.js > getPinyin > [get-pinyin]dict2,K,K
+zh-lx__pinyin-pro-279,test/get-pinyin.test.js > getPinyin > [get-pinyin]double symbol,K,K
+zh-lx__pinyin-pro-279,test/get-pinyin.test.js > getPinyin > [get-pinyin]length greater than 5,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html-custom-class]remove rp,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html-custom-class]自定义类名,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html-custom-class]自定义类名控制,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html-non-chinese]带标点,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html-wrap-non-chinese]带标点包裹,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html]不带音调,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html]正常拼音,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html]非中国汉字 + wrapNonChinese: true,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html]非中国汉字：𦒹,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html]非汉字和汉字混合,K,K
+zh-lx__pinyin-pro-279,test/html.test.js > html > [html]非汉字：字母a,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]any,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]any&continuous,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]any&empty,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]any&nonZh,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]any&space,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]basic,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]default,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]fail,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]fail with sucess,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]first & double unicode,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]first&space,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]insensitive,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision any,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision every fail,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision every success,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision first fail,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision first success,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision ignore space,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision none,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]lastPrecision preserve space,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]multiple1,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]multiple2,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]nonZh match,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]precision continuous,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]precision not continuous,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]precision preserve space,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]start,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]start and continuous,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]uncontinuous,K,K
+zh-lx__pinyin-pro-279,test/match.test.js > match > [match]v,-,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]base,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]multiple+surname同时使用,K,K
+zh-lx__pinyin-pro-279,"test/multiple.test.js > multiple > [multiple]multiple+surname同时使用,多音字优先使用姓氏读音",K,K
+zh-lx__pinyin-pro-279,"test/multiple.test.js > multiple > [multiple]multiple+surname同时使用,无surname",K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]单字,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]单字数组,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]去 tone 同音,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]汉字和非汉字混合：multiple: false,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非中国汉字和汉字混合（多音字仅单字生效）,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非中国汉字：多个越南喃字,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非中国汉字：越南喃字,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非单字,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非单字数组,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非字符串：multiple: false,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非汉字：多个字母,K,K
+zh-lx__pinyin-pro-279,test/multiple.test.js > multiple > [multiple]非汉字：字母,K,K
+zh-lx__pinyin-pro-279,test/nonZh.test.js > nonZh > [nonZh]consecutive,K,K
+zh-lx__pinyin-pro-279,test/nonZh.test.js > nonZh > [nonZh]has space,K,K
+zh-lx__pinyin-pro-279,test/nonZh.test.js > nonZh > [nonZh]init,K,K
+zh-lx__pinyin-pro-279,test/nonZh.test.js > nonZh > [nonZh]removed,K,K
+zh-lx__pinyin-pro-279,test/nonZh.test.js > nonZh > [nonZh]scope regexp,K,K
+zh-lx__pinyin-pro-279,test/nonZh.test.js > nonZh > [nonZh]spaced,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]first with num,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]none,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]none-array,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]none-嗯,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]num,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]num-array,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]specials,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]symbol,K,K
+zh-lx__pinyin-pro-279,test/pattern-mix-tone-type.test.js > toneType > [pattern-mix-tone-type]symbol-array,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]final,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]final-all,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]final-array,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]first-all,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]first-all-none,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]initial,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]initial-all,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]initial-array,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]nonZh,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]num,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]num-all,K,K
+zh-lx__pinyin-pro-279,test/pattern.test.js > pattern > [pattern]num-array,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > [pinyin-fn]empty string,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > [pinyin-fn]not string type,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > [pinyin-fn]origin,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > [pinyin-fn]with space,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > array,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > left_pinyin,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > long_text,K,K
+zh-lx__pinyin-pro-279,test/pinyin-fn.test.js > pinyinFn > right_pinyin,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]all,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]all&nonZh,F,F
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]array,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]empty,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]nonzh,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]normal,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]num,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]toneType,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]toneType&num,K,K
+zh-lx__pinyin-pro-279,test/polyphonic.test.js > polyphonic > [polyphonic]type error,K,K
+zh-lx__pinyin-pro-279,test/remove-non-zh.test.js > removeNonZh > [removeNonZh]mix,K,K
+zh-lx__pinyin-pro-279,test/remove-non-zh.test.js > removeNonZh > [removeNonZh]none,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment final nonZh > [separator]final nonZh,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]AllArray,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]AllSegment,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]AllString,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]PinyinArray,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]PinyinSegment,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]PinyinString,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]ZhArray,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]ZhSegment,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment format > [format]ZhString,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment separator > [format]separator,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment surname mode > segment surname mode,K,K
+zh-lx__pinyin-pro-279,test/segment.test.js > segment unexpected type > segment unexpected type,K,K
+zh-lx__pinyin-pro-279,test/segmentit.test.js > segmentit > [surname]segmentit with custom,K,K
+zh-lx__pinyin-pro-279,test/segmentit.test.js > segmentit > [surname]segmentit-max-probability,K,K
+zh-lx__pinyin-pro-279,test/segmentit.test.js > segmentit > [surname]segmentit-reverse-max-match,K,K
+zh-lx__pinyin-pro-279,test/segmentit.test.js > segmentit > [surname]segmentit:min-segmentit,K,K
+zh-lx__pinyin-pro-279,test/separator.test.js > separator > [separator]分割符,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > [special tone sandhi]绕口令 > [special tone sandhi]了,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > [special tone sandhi]绕口令 > [special tone sandhi]绕口令1,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > [special tone sandhi]绕口令 > [special tone sandhi]绕口令2,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > [special tone sandhi]绕口令 > [special tone sandhi]绕口令3,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > [special tone sandhi]绕口令 > [special 々]々,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音 一行,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音 一行人,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音 两行,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音 二百零一行,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音 多重,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音（年份） 一九一〇年,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音（年份） 一九一零年,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音（年份） 二〇〇一年,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > number > [number]数字发音（年份） 二〇一〇年,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi for toneSandhi false]一会儿,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一二三四五,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一会儿,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一千一百一十一,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一地,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一地鸡毛,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一声声一更更,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一更,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一更天,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一枕黄粱,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一路,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一路公交,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一路顺风,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一重山水,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]一面,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]不,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]九一年,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]五月一号,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]山一重水一重,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]得之一寸光,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]有一说一,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]说一说,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]风一更一声声,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “一” > [special tone sandhi]风一更雪一更,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “不” > [special tone sandhi]不悦,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “不” > [special tone sandhi]不甘,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “不” > [special tone sandhi]他说不！,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “不” > [special tone sandhi]要不你走,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > tone sandhi for “不” > [special tone sandhi]说不说,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > 交叉词语测试 > [special tone sandhi]以那次空难为例,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > 交叉词语测试 > [special tone sandhi]曾经沧海难为水,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > 交叉词语测试 > [special tone sandhi]空难为何发生,K,K
+zh-lx__pinyin-pro-279,test/special.test.js > 交叉词语测试 > [special tone sandhi]难为,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname head,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname head2,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname1,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname2,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname3,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname4,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname5,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]multiple surname6,K,K
+zh-lx__pinyin-pro-279,test/surname.test.js > surname > [surname]surname head double,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]final_num多音字,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]final_num多音字数组,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]final_num字符串,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]final_num数组,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]initial_num字符串,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]initial_num数组,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]nonZh,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]nonZh with consecutive,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]none,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]num,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]num_none字符串,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]num_none数组,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]num_num字符串,K,K
+zh-lx__pinyin-pro-279,test/tone-type.test.js > pattern with toneType > [tone-type]num_num数组,K,K
+zh-lx__pinyin-pro-279,test/toneSandhi.test.js > toneSandhi > [toneSandhi]不,K,K
+zh-lx__pinyin-pro-279,test/type.test.js > types > [types]no alias,K,K
+zh-lx__pinyin-pro-279,test/v.test.js > v > [v]no v,K,K
+zh-lx__pinyin-pro-279,test/v.test.js > v > [v]no v toneType none,K,K
+zh-lx__pinyin-pro-279,test/v.test.js > v > [v]nonZh,K,K
+zh-lx__pinyin-pro-279,test/v.test.js > v > [v]v,K,K
+zh-lx__pinyin-pro-279,test/v.test.js > v > [v]v toneType none,K,K

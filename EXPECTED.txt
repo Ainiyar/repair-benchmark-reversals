@@ -1,0 +1,106 @@
+
+--- legacy/verify.py ---
+Census board records / comparable / pairs / overlap / inverse pairs 860 816 2219 138 2
+Census update records / comparable / pairs / overlap / inverse pairs 21272 19755 278828 16682 8
+Census v2 records / comparable / pairs / overlap / inverse pairs 32079 29002 530548 47973 155
+V2 pairs/tasks/repos/languages [134, 119, 69, 9] [121, 106, 63, 9]
+seen 0 [105, 90, 54, 9]
+complete 1 [113, 99, 60, 8]
+strict 1 [34, 34, 25, 7]
+code 1 [108, 93, 55, 8]
+base_merge 1 [65, 65, 43, 8]
+F 1 [69, 65, 42, 9]
+By language Counter({'python': 23, 'go': 19, 'rust': 18, 'ts': 14, 'js': 13, 'php': 9, 'java': 6, 'cpp': 3, 'ocaml': 1})
+Repos grouped by task count Counter({1: 41, 2: 13, 3: 5, 4: 2, 7: 1, 9: 1})
+Carry-over: three-snapshot / paired-in-new Counter({('1', '1'): 6, ('1', '0'): 5, ('0', '1'): 1, ('0', '0'): 1})
+Leaderboard Counter({'clear': 847, 'ask': 10, 'open': 3}) Counter({('head_commit', '1', '0'): 6, ('merge_commit', '0', '1'): 4})
+Full block endpoints on PR signed lines Counter({'1': 16})
+Recorded invocations, before adding the component analysis 352 seconds 1955.07
+update stock release Counter({'0111': 6, '0100': 1})
+update stock rerun Counter({'0111': 6, '0100': 1})
+update trim release Counter({'0111': 6, '0011': 1})
+update trim rerun Counter({'0011': 7})
+v2 stock release Counter({'0100': 3, '0000': 1})
+v2 stock rerun Counter({'0100': 4})
+v2 trim release Counter({'0000': 3, '1011': 1})
+v2 trim rerun Counter({'0011': 2, 'no_F': 2})
+V2.1 transitions Counter({('K', 'K'): 1035, ('-', 'K'): 53, ('F', 'K'): 51, ('F', 'F'): 14})
+graph-gophers__graphql-go-356 restore/incl. earlier IDs (BDRU) 0000 0000
+kinto__kinto-http.py-138 restore/incl. earlier IDs (BDRU) 0111 0011
+openmdao__openmdao-3190 restore/incl. earlier IDs (BDRU) 0111 0011
+pyomo__pyomo-2849 restore/incl. earlier IDs (BDRU) 0111 0011
+python-babel__babel-338 restore/incl. earlier IDs (BDRU) 0111 0011
+stac-utils__pystac-208 restore/incl. earlier IDs (BDRU) 0111 0011
+zh-lx__pinyin-pro-279 restore/incl. earlier IDs (BDRU) 0111 0011
+
+--- legacy/checkmore.py ---
+All timed invocations 396 total child elapsed seconds 2200.04
+Factory calls, dimension probes and scores
+0 0 5 0
+0 1 17 1
+1 0 5 0
+1 1 17 1
+component released Counter({'0011': 74, '0101': 18})
+component scoped Counter({'0101': 18})
+Independently reconstruct scoped lists from per-name records
+astropenguin__xarray-dataclasses-87 1 9 1 8 0
+core-gatech-group__serpent-tools-273 0 19 17 2 0
+dai-lab__copulas-106 0 34 33 1 0
+graph-gophers__graphql-go-356 3 442 376 20 46
+kinto__kinto-http.py-138 3 104 103 1 0
+liampauling__flumine-200 3 95 94 1 0
+openmdao__openmdao-3190 1 37 36 1 0
+pyomo__pyomo-2849 1 71 70 1 0
+python-babel__babel-338 1 179 176 3 0
+stac-utils__pystac-208 1 34 33 1 0
+zh-lx__pinyin-pro-279 4 272 271 1 0
+pair set board 2
+pair set v2 155
+pair set update 8
+Recorded comparisons verified.
+Release scripts in the local environments: 56 runs, 9012 individual name decisions incl. repetitions. All matched.
+
+--- recompute.py ---
+Direct survey. Uniform 300 from 21272, eligible 191, inspected 2, confirmed 0. Exact 95% interval (counts) (0, 258)
+Uniform conditional sample. Eligible 12991, sampled 1000, reviewed 17, 90 outside paths. {'other': 8, 'confirmed': 4, 'opposite': 5}
+Head-side matches ['altair-viz__altair-1839', 'graph-gophers__graphql-go-356', 'jax-ml__jax-27059', 'phpoffice__phpspreadsheet-4302']
+Hits 3 scaled estimate 0.1832%; exact 95% interval [9,110] or [0.0423,0.5171]%
+Hits 4 scaled estimate 0.2443%; exact 95% interval [16,129] or [0.0752,0.6064]%
+Hits 5 scaled estimate 0.3054%; exact 95% interval [23,147] or [0.1081,0.6910]%
+pr_shared 1 15 exact from scoped task and upstream diff (1, 9)
+pr_shared 0 91 exact from scoped task and upstream diff (86, 88)
+strict 1 34 exact from scoped task and upstream diff (32, 32)
+strict 0 72 exact from scoped task and upstream diff (55, 65)
+anchor 1 90 exact from scoped task and upstream diff (87, 87)
+anchor 0 16 exact from scoped task and upstream diff (0, 10)
+source_count 1 103 exact from scoped task and upstream diff (86, 96)
+source_count 0 3 exact from scoped task and upstream diff (1, 1)
+Trace reconstructions 16 in 4 tasks, 14 distinct diffs. Matching local V2 credits 12/16. Two V2.1 tasks, 8/8 unmodified pass both policies. With reversals 8/8 vs 0/8. FastMCP 4/4 vs 0/4 with earlier check. OpenMDAO 0/4 vs 4/4 when outside edits added.
+200 runs in 100 cells, all repeated decisions matched. Cumulative elapsed seconds 814.66
+
+--- linkage.py ---
+V2.1 executed and unexecuted [('1', {'go': 1, 'python': 5, 'ts': 1}), ('0', {'rust': 2, 'java': 1, 'ocaml': 1, 'go': 1, 'ts': 1})]
+Different paths between scoped and upstream prod [('kinto__kinto-http.py-138', 'CHANGELOG.rst'), ('liampauling__flumine-200', 'flumine/clients/baseclient.py')]
+Different paths between scoped and upstream test [('graph-gophers__graphql-go-356', 'internal/schema/schema_test.go'), ('kinto__kinto-http.py-138', 'kinto_http/tests/test_client.py'), ('liampauling__flumine-200', 'tests/test_clients.py'), ('openmdao__openmdao-3190', 'openmdao/components/tests/test_add_subtract_comp.py'), ('pyomo__pyomo-2849', 'pyomo/core/tests/unit/test_indexed_slice.py'), ('python-babel__babel-338', 'tests/test_dates.py'), ('zh-lx__pinyin-pro-279', 'test/all.test.js')]
+graph-gophers__graphql-go-356 F/K 3 442 versus 3 443 same failures 20 other nonpasses 46
+kinto__kinto-http.py-138 F/K 3 104 versus 2 104 same failures 1 other nonpasses 0
+openmdao__openmdao-3190 F/K 1 37 versus 1 38 same failures 1 other nonpasses 0
+pyomo__pyomo-2849 F/K 1 71 versus 1 71 same failures 1 other nonpasses 0
+python-babel__babel-338 F/K 1 179 versus 4 176 same failures 3 other nonpasses 0
+stac-utils__pystac-208 F/K 1 34 versus 1 34 same failures 1 other nonpasses 0
+zh-lx__pinyin-pro-279 F/K 4 272 versus 3 272 same failures 1 other nonpasses 0
+{'tasks': 6, 'pr_paths': 18, 'original_execution_records': 98} Identical missing-credit records 74 explicit failures 28
+Tasks with identical name-to-role maps 2
+
+SELECTED RESULTS
+V2: 121 pairs, 106 target tasks, 63 repositories, 9 languages.
+Cached scan median 5.54 s.
+V2.1 tests = stock, list = release  {'distributed only': 1, 'both': 6}
+V2.1 tests = stock, list = rerun    {'distributed only': 1, 'both': 6}
+V2.1 tests = trim , list = release  {'upstream only': 1, 'both': 6}
+V2.1 tests = trim , list = rerun    {'upstream only': 7}
+Reconstruction sensitivity: 5/7 role maps changed, 28 explicit failures, 46 other missing credits.
+Agent comparisons by task (trajectory counts for the first pass).
+pyomo__pyomo-2849 as reconstructed (published/rebuilt) [4, 4] with the historical reversal [4, 0]
+stac-utils__pystac-208 as reconstructed (published/rebuilt) [4, 4] with the historical reversal [4, 0]
+Completed. These are analyses of recorded observations, with no new project executions.

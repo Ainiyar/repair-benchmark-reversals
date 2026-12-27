@@ -1,0 +1,201 @@
+plan,program,tests,repeat,method,derivative,printed,correct
+chain,distributed,distributed,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,distributed,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,distributed,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,distributed,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,prior,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,prior,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,prior,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+chain,distributed,prior,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+chain,restored,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,restored,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,restored,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,restored,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,restored,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,restored,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,restored,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,restored,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,start,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,start,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,start,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,start,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,start,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,start,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+chain,start,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+chain,start,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+one,distributed,one,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+one,distributed,one,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+one,distributed,one,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+one,distributed,one,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+one,restored,one,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+one,restored,one,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+one,restored,one,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+one,restored,one,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+one,start,one,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+one,start,one,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+one,start,one,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+one,start,one,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,distributed,distributed,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,distributed,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,distributed,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,distributed,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,prior,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,prior,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,prior,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,distributed,prior,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310cmd,merged,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,merged,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,merged,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,merged,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,merged,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,merged,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,merged,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,merged,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,restored,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,restored,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,restored,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,restored,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,restored,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,restored,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,restored,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,restored,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,start,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,start,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,start,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,start,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,start,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,start,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310cmd,start,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310cmd,start,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,distributed,distributed,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,distributed,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,distributed,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,distributed,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,prior,0,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,prior,0,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,prior,1,fd,3.000000000419334,"Raw FD Derivative (J{fd_opts['method']})
+{fd}",0
+py310,distributed,prior,1,cs,3.0,"Raw CS Derivative (J{fd_opts['method']})
+{fd}",0
+py310,merged,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,merged,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,merged,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,merged,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,merged,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,merged,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,merged,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,merged,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,restored,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,restored,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,restored,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,restored,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,restored,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,restored,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,restored,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,restored,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,start,distributed,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,start,distributed,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,start,distributed,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,start,distributed,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,start,prior,0,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,start,prior,0,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1
+py310,start,prior,1,fd,3.000000000419334,"Raw FD Derivative (Jfd)
+[[3.]]",1
+py310,start,prior,1,cs,3.0,"Raw CS Derivative (Jcs)
+[[3.]]",1

@@ -1,0 +1,9 @@
+left,right,repo,prod,test
+clap-rs__clap-5959,clap-rs__clap-5961,clap-rs/clap,"[""clap_builder/src/parser/parser.rs""]","[""tests/derive/doc_comments_help.rs"", ""tests/derive/help.rs"", ""tests/derive/utils.rs""]"
+focus-shift__jollyday-743,focus-shift__jollyday-745,focus-shift/jollyday,"[""jollyday-core/src/main/resources/holidays/Holidays_ch.xml""]","[""jollyday-tests/src/test/java/de/focus_shift/jollyday/tests/CalendarChecker.java""]"
+goblint__cil-135,goblint__cil-139,goblint/cil,"[""doc/cil.tex"", ""src/cil.mli"", ""src/ciloptions.ml"", ""src/cilutil.ml"", ""src/frontc/cparser.mly"", ""src/goblintCil.ml"", ""src/main.ml""]","[""test/testcil.pl""]"
+helm__helm-7040,helm__helm-7640,helm/helm,"[""cmd/helm/root.go""]","[""cmd/helm/root_test.go""]"
+openmdao__openmdao-3190,openmdao__openmdao-3191,openmdao/openmdao,"[""openmdao/components/submodel_comp.py""]","[""openmdao/components/tests/test_submodel_comp.py""]"
+pyomo__pyomo-2848,pyomo__pyomo-2849,pyomo/pyomo,"[""pyomo/contrib/fbbt/fbbt.py""]","[""pyomo/contrib/fbbt/tests/test_fbbt.py""]"
+rust-lang__cargo-14579,rust-lang__cargo-14587,rust-lang/cargo,"[""src/cargo/core/compiler/mod.rs""]","[""tests/testsuite/rustc.rs""]"
+shapesecurity__salvation-203,shapesecurity__salvation-204,shapesecurity/salvation,"[""src/main/java/com/shapesecurity/salvation/directiveValues/HashSource.java""]","[""src/test/java/com/shapesecurity/salvation/Base64ValueTest.java"", ""src/test/java/com/shapesecurity/salvation/PolicyQueryingTest.java""]"

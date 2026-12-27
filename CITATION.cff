@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this replication package and acknowledge the upstream datasets.
+title: Replication package for When a repair benchmark undoes an earlier fix
+version: 1.0.0
+authors:
+- given-names: Ainiyaer
+  family-names: Xilali
+  affiliation: College of Computer Science and Artificial Intelligence, Fudan University
+  orcid: https://orcid.org/0009-0006-7780-1019
+- given-names: Yutian
+  family-names: Chen
+  affiliation: College of Future Information Technology, Fudan University
+  orcid: https://orcid.org/0009-0003-6180-0378
+abstract: Two repairs can pass every scored test even when one reverses an earlier
+  fix. This package traces paired production and test reversals in SWE-rebench, reproduces
+  the comparison of published and rebuilt scoring lists, and redraws five figures.
+  The offline scripts use recorded observations. The trajectory analysis retains byte-equality
+  groups and links to the upstream sources for independent inspection.
+keywords:
+- Software repair
+- Regression testing
+- Benchmark construction
+- Test oracles
+- Software evolution
+
+license:
+- MIT
+- CC-BY-4.0
+repository-code: https://github.com/Ainiyar/repair-benchmark-reversals

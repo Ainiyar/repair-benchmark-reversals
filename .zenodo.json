@@ -1,0 +1,28 @@
+{
+  "title": "Replication package for When a repair benchmark undoes an earlier fix",
+  "creators": [
+    {
+      "name": "Xilali, Ainiyaer",
+      "affiliation": "College of Computer Science and Artificial Intelligence, Fudan University",
+      "orcid": "0009-0006-7780-1019"
+    },
+    {
+      "name": "Chen, Yutian",
+      "affiliation": "College of Future Information Technology, Fudan University",
+      "orcid": "0009-0003-6180-0378"
+    }
+  ],
+  "description": "Two repairs can pass every scored test even when one reverses an earlier fix. This package traces paired production and test reversals in SWE-rebench, reproduces the comparison of published and rebuilt scoring lists, and redraws five figures. The offline scripts use recorded observations. The trajectory analysis retains byte-equality groups and links to the upstream sources for independent inspection. The authors release their code under MIT and their original data and documentation under CC BY 4.0. Upstream materials retain their respective terms.",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "keywords": [
+    "Software repair",
+    "Regression testing",
+    "Benchmark construction",
+    "Test oracles",
+    "Software evolution"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "access_right": "open"
+}
